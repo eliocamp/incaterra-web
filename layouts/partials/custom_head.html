@@ -97,27 +97,36 @@
 }
     
 .container-cabania {
+  position: relative;       /* anchors the stretched link */
   background-size: cover;
-  height: 250px;
-  width : 250px;
+  height: 350px;
+  width: 350px;
   margin: 2px;
 }
 
 .cabania-text {
-  position:  relative;
   height: 100%;
   width: 100%;
-  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: flex-end;  /* top of the container */
+  
 }
 
-.cabania-text p {
-  text-align: center;
-  vertical-align: middle;
-  line-height: 250px; 
-  color: white !important;
-  
-  
+.cabania-text > p a::after {
+  content: "";
+  position: absolute;
+  inset: 0;                 /* covers the whole card */
 }
+
+.cabania-text > p {
+  width: 100%;              /* extends edge to edge */
+  margin: 0;                /* default <p> margins would offset it */
+  padding: 8px 0;           /* band height = text height + padding */
+  background-color: var(--section-dark-bg-color);
+  color: white;
+  text-align: center;
+}
+
 
 @media screen and (max-width: 500px) {
   .container-flex {

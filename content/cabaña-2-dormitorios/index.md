@@ -15,3 +15,4 @@ Cabaña de dos pisos con dos dormitorios.
 Sábanas y frazadas incluidas. 
 
 {{< foldergallery src="images/cabaña-8-p" >}}
+

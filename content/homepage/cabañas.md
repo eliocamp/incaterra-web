@@ -13,24 +13,17 @@ header_menu: true
 * Check out flexible (sujeto a disponibilidad)
 
 
-<div class = "container-flex">
-  <a href = "/cabaña-1-dormitorio/">
-    <div class="container-cabania", style= "background-image: url(/images/cabaña2.jpeg);">
-      <div class="cabania-text">
-        <p> Cabaña de un dormitorio</p>
-      </div>
+<div class="container-flex">
+  <div class="container-cabania" style="background-image: url(/images/cabaña2.jpeg);">
+    <div class="cabania-text">
+      <p><a href="/cabaña-1-dormitorio/">Cabaña de un dormitorio</a></p>
     </div>
-  </a>
+  </div>
 
-  <a href = "/cabaña-2-dormitorios/">
-    <div class="container-cabania", style= "background-image: url(/images/cabaña4.jpeg);">
-      <div class="cabania-text">
-        <p> Cabaña de dos dormitorios</p>
-      </div>
+  <div class="container-cabania" style="background-image: url(/images/cabaña4.jpeg);">
+    <div class="cabania-text">
+      <p><a href="/cabaña-2-dormitorios/">Cabaña de dos dormitorios</a></p>
     </div>
-  </a>
-
+  </div>
 </div>
-
-
 
